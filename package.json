@@ -1,0 +1,24 @@
+{
+  "name": "web-umkm-distrik-prafi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web UMKM Distrik Prafi - frontend + Node.js + MySQL",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "setup-db": "node src/setup-db.js",
+    "build": "node src/setup-db.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

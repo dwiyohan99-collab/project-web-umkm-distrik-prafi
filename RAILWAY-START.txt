@@ -1,0 +1,21 @@
+WEB UMKM DISTRIK PRAFI — RAILWAY
+
+Yang diperlukan hanya akun Railway + GitHub.
+
+1. Upload project ini ke GitHub.
+2. Railway -> New Project -> Deploy from GitHub Repo.
+3. Pilih repository.
+4. Add Service -> Database -> MySQL.
+5. Pada service aplikasi, Variables, isi:
+   DB_HOST=${{MySQL.MYSQLHOST}}
+   DB_PORT=${{MySQL.MYSQLPORT}}
+   DB_USER=${{MySQL.MYSQLUSER}}
+   DB_PASSWORD=${{MySQL.MYSQLPASSWORD}}
+   DB_NAME=${{MySQL.MYSQLDATABASE}}
+   JWT_SECRET=buat-secret-panjang-acak
+   NODE_ENV=production
+6. Deploy.
+7. Generate Domain pada service aplikasi.
+8. Buka URL Railway.
+
+Tidak perlu XAMPP, MySQL lokal, Docker Desktop, atau Node.js lokal untuk deployment.
